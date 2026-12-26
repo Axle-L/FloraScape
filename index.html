@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>植物图鉴 · FloraScape</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="guide.css">
+<script defer src="data.js"></script><script defer src="core.js"></script>
+<script defer src="layout.js"></script><script defer src="migration.js"></script><script defer src="guide.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap head">
+<a class="logo" href="#atlas"><img src="mark.svg" alt="">FloraScape</a>
+<nav aria-label="主菜单"><a href="#atlas">植物图鉴</a><a href="#care">植物养护</a><a target="_blank" rel="noopener" title="打开花境设计工作台" href="design.html">花境设计</a><a href="#sources">数据来源</a></nav>
+<div class="actions"><a href="#migrate" id="mig"></a><a href="#compare" id="compare"></a></div></div></header>
+<main class="wrap" id="main"><p>正在读取植物资料… 如无法打开，请检查本目录中的 data.js 及配套脚本。</p></main>
+<footer class="wrap"><span>FloraScape　/　v1.6.0 · 开放字段版</span><div><a href="#sources">数据来源与许可</a>　<a href="THIRD_PARTY_NOTICES.md">许可说明</a></div></footer>
+<dialog id="detail" aria-labelledby="detailName"></dialog>
+<div id="toast" role="status"></div>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>花境设计 · FloraScape</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="bed.css">
+<script defer src="data.js"></script><script defer src="core.js"></script><script defer src="migration.js"></script>
+<script defer src="layout.js"></script><script defer src="plan.js"></script><script defer src="drawing.js"></script>
+<script defer src="sheets.js"></script><script defer src="workbook.js"></script><script defer src="bed.js"></script>
+</head>
+<body>
+<header><div class="head wrap"><a class="logo" href="index.html"><img src="mark.svg" alt="">FloraScape</a><nav aria-label="主菜单"><a href="index.html#atlas">植物图鉴</a><a href="index.html#care">植物养护</a><a href="design.html" aria-current="page">花境设计</a><a href="index.html#sources">数据来源</a></nav><div class="actions"><button data-act="help">使用帮助</button></div></div></header>
+<main class="wrap">
+<section class="project"><div class="name"><strong id="name"></strong><button data-act="site" aria-label="编辑名称和场地" data-icon="pen"></button><small id="save"></small></div>
+<div class="buttons"><button data-act="new" data-icon="plus">新建</button><button data-act="open" data-icon="folder">导入</button><input hidden type="file" accept=".json" id="file"><button data-act="json" data-icon="down">保存方案</button><button data-act="export" class="solid" data-icon="share">成果与导出</button></div></section>
+<div class="studio">
+<section class="library box"><div class="libtitle"><h2>植物配置 <small id="nKinds"></small></h2><button class="solid" data-act="library" data-icon="plus">选材</button></div>
+<div id="palette"></div>
+<div id="inspector"></div></section>
+<section class="drawing box">
+<div class="ribbon"><div class="tabs"><button data-mode="plan">种植平面</button><button data-mode="bubble">泡泡图</button></div><div class="buttons"><button data-act="site" data-icon="size" id="size"></button><button data-tool="border" data-icon="border">编辑边界</button></div></div>
+<div class="toolrow"><div class="buttons"><button data-tool="select" data-icon="cursor">选择</button><button data-tool="add" data-icon="plus">种植</button><button data-tool="pan" data-icon="pan">平移</button><span class="sep"></span><button data-act="undo" data-icon="undo" title="撤销 Ctrl+Z"></button><button data-act="redo" data-icon="redo" title="重做 Ctrl+Y"></button><button data-act="remove" data-icon="trash" title="删除选中株"></button></div><div class="buttons"><button data-act="label" data-icon="tag">编号</button><button data-act="grid" data-icon="grid">网格</button></div></div>
+<div id="stage"><svg id="board" tabindex="0" aria-label="花境平面编辑区"></svg><div class="zoom"><button data-act="minus" title="缩小">−</button><output id="ratio"></output><button data-act="plus" title="放大">＋</button><span class="sep"></span><button data-act="fit" data-icon="fit" title="适配全图"></button></div></div>
+<div id="context"></div>
+<div class="status"><span id="instruction"></span><span id="xy">单位 m</span></div>
+</section></div>
+<section class="totals box"><div id="totals"></div><div class="buttons"><button data-report="flower" data-icon="calendar">花期表</button><button data-report="list" data-icon="list">苗木表</button><button data-report="months" data-icon="chart">分析图</button></div></section>
+</main>
+<dialog id="modal"></dialog><div id="notice" role="status"></div>
+</body></html>

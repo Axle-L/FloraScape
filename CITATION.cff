@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite FloraScape and credit each dataset and image separately. See THIRD_PARTY_NOTICES.md."
+title: "FloraScape"
+abstract: "Offline plant reference, monthly care guide and flower border planner for Chinese readers."
+type: software
+version: "1.6.0"
+authors:
+  - name: "Axle"

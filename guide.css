@@ -1,0 +1,89 @@
+/* FloraScape 植物图鉴与养护工作区 */
+:root{--wash:#f1f5ee;--teal:#267057;--warm:#9a571e}
+dialog{width:min(1140px,95vw);max-width:96vw}
+.spread{grid-template-columns:37% minmax(0,1fr)}
+aside{position:sticky;top:80px;max-height:calc(90vh - 100px);overflow:auto;scrollbar-width:thin}
+figure img{height:min(40vh,380px)}
+figcaption b{font-size:14px;color:var(--green)}
+#pane,aside{scroll-margin-top:80px}
+#pane h3,.matrix h3,.tablebar h3{display:flex;align-items:center;gap:9px;letter-spacing:.02em}
+#pane h3:before,.matrix h3:before,.tablebar h3:before{content:'';width:4px;height:17px;border-radius:4px;background:#739665}
+#pane h3{margin:19px 0 12px}
+.identity,.parts,.legend,.careheading,.work>div,.tablebar{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.identity{margin:10px 0 0}
+.token{display:inline-block;padding:3px 10px;font-size:13px;color:#326040;border-radius:6px;background:#ecf3e8;overflow-wrap:anywhere}
+.scope{font-size:13px;border-left:2px solid #ccb073;background:#faf6ea;color:#785427;padding:7px 12px;margin:12px 0}
+.tabs{justify-content:space-between;gap:8px}
+.tabs button{font-weight:500}
+.observe{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.observe>div,.summary,.work,.monthnote{background:var(--wash);border-radius:12px;padding:16px;line-height:1.75;overflow-wrap:anywhere}
+.observe b{display:flex;gap:7px;color:var(--green);align-items:center;font-size:14px}
+.observe>div+div{background:#f9f2ef}
+.observe>div+div b{color:#8c4c4b}
+.observe p{margin-top:6px;font-size:14px}
+.parts{font-size:13px;color:var(--sub);margin:15px 0 7px}
+.parts button,.year summary{color:var(--green)}
+.parts button{border:1px solid #cadcca;padding:4px 12px;border-radius:22px}
+.parts button:hover,.year button:hover{background:var(--mist)}
+.conditions>div{display:grid;grid-template-columns:80px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--edge);font-size:14px}
+.conditions b{font-weight:500;color:var(--sub)}
+.conditions .token{margin:0 5px 5px 0}
+.work{margin:16px 0;padding:16px 20px}
+.work>div{justify-content:space-between}
+.work .token{background:#dfead8}
+.work dl{margin-bottom:0;gap:9px;grid-template-columns:70px 1fr}
+.work dt:nth-of-type(4),.work dd:nth-of-type(4){font-weight:600;color:var(--warm)}
+.priority{color:#935517}
+.work p{margin:9px 0;font-size:14px}
+.year{padding:12px 0;border-block:1px solid var(--edge)}
+.year .fine{margin:10px 0}
+.year button{display:grid;grid-template-columns:54px 1fr 2fr;gap:6px;text-align:left;padding:9px 8px;font-size:13px;width:100%;border-radius:6px}
+#pane .months{display:grid;grid-template-columns:repeat(6,1fr)}
+#pane .months button{min-width:0}
+.monthrow{gap:14px;background:#fff;padding:18px 22px;border:1px solid var(--edge);border-radius:14px;justify-content:space-between}
+.careheading span,.task b{background:#edf3e5;color:var(--green);font-weight:500;padding:3px 8px;font-size:13px;border-radius:5px}
+.task b{margin-right:8px}
+.filters{padding:16px;background:#fff;border:1px solid var(--edge);border-radius:12px;margin-bottom:18px}
+.filters select{max-width:154px}
+#pane .season{gap:4px}
+.season button,.strip button{font-size:12px;color:#607568;border-radius:7px;padding:4px 2px}
+.season button[aria-pressed=true],.strip button[aria-pressed=true]{background:var(--ink);color:#fff}
+.state{display:flex;align-items:center;justify-content:center;border-radius:5px;color:#667069;background:#eff1ee;font-weight:500}
+#pane .season b{display:flex;height:34px;margin-top:4px}
+.state-京,.state-同{background:var(--teal);color:white}
+.state-异{color:#765224;background:repeating-linear-gradient(135deg,#f2dbac 0 4px,#faeacb 4px 8px)}
+.state-参{color:#365e87;background:#dcedf7}
+.legend{gap:8px 14px;font-size:12px;color:var(--sub);margin:12px 0}
+.legend>span{display:inline-flex;align-items:center;gap:5px}
+.legend b{width:23px;height:23px}
+.monthnote{padding:12px 15px;margin-bottom:10px}
+.keys{font-size:13px;overflow-wrap:anywhere;padding:6px 0;line-height:2}
+.comparehead{padding:30px 0 16px}
+.comparehead p{margin:10px 0}
+.comparehead select{max-width:75%}
+.comparisons{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.comparisons .open{display:flex;align-items:center}
+.comparisons .cover{width:36%;flex-shrink:0;aspect-ratio:auto;align-self:stretch;min-height:132px}
+.comparisons .cover img{position:absolute}
+.comparisons .copy{padding:16px 34px 16px 14px}
+.comparisons .copy h3{font-size:18px}
+.comparisons .pick{top:6px;right:5px;border:1px solid var(--edge)}
+.matrix{background:white;border:1px solid var(--edge);border-radius:14px;padding:20px 24px;margin:20px 0}
+.matrixScroll,.comparisonTable{overflow:auto;scrollbar-width:thin}
+.mo{min-width:625px;margin:10px 0}
+.mo>div{display:grid;grid-template-columns:150px 1fr;gap:8px;margin:6px 0;align-items:center;font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;text-align:center}
+.strip .state{font-size:13px;min-height:28px}
+.totals{color:var(--green)}
+.tablebar{justify-content:space-between;margin:24px 0 12px}
+.comparisonTable{max-height:72vh;border:1px solid var(--edge);border-radius:12px;background:white}
+table{table-layout:fixed;border-spacing:0;width:100%;min-width:720px;font-size:14px;line-height:1.7}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--edge);padding:12px 17px;overflow-wrap:anywhere}
+th:first-child{width:140px}
+thead th{position:sticky;top:0;z-index:1;background:var(--green);color:#fff}
+tbody th{font-weight:500;color:#526d5a}
+tbody tr:hover{background:#f6f9f3}
+.group th{background:var(--mist);color:var(--green);font-weight:700;padding-block:9px}
+@media(max-width:1000px){.comparisons .open{display:block}.comparisons .cover{width:100%}.comparisons .copy{padding:10px}.comparisons .cover{min-height:110px}.comparisons .copy h3{font-size:16px}}
+@media(max-width:850px){aside{position:static;max-height:none;overflow:visible}figure img{height:220px}.spread{grid-template-columns:1fr}.tabs{justify-content:start;gap:18px}.comparisons{grid-template-columns:repeat(3,minmax(180px,1fr))}.mo>div{grid-template-columns:112px 1fr}.mo>div>span{position:sticky;left:0;background:#fff}.matrix{padding:15px}.comparisonTable{max-height:68vh}th:first-child{width:95px;position:sticky;left:0}thead th:first-child{z-index:2}tbody th:not([colspan]){background:var(--paper)}}
+@media(max-width:580px){.observe{grid-template-columns:1fr}.observe>div{padding:12px}.tabs{font-size:13px;gap:14px;white-space:nowrap;flex-wrap:wrap}.tabs button{padding:4px 0 7px}.spread{gap:12px}.work{padding:12px}.work dl{grid-template-columns:60px 1fr}.year button{grid-template-columns:40px 1fr 1.6fr}.monthrow{padding:12px}.monthrow .months{display:grid;width:100%;grid-template-columns:repeat(6,1fr)}.monthrow button{min-width:0}.careheading{gap:6px}.comparisonTable td,.comparisonTable th{padding:9px}.filters select{max-width:none}.conditions>div{grid-template-columns:62px 1fr}.comparehead h1{font-size:31px}.comparehead select{max-width:70%}}

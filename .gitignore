@@ -1,0 +1,11 @@
+*.bak
+*.sqlite*
+*.zip
+*.xls*
+*.json
+*.log
+*.env
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
